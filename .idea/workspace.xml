@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6dc19069-e6e2-427d-9d14-87cc8b6ef621" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2uMi73VfoqXlJsqWngz5F1pjw1F" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/aboelela/dev/front-end/react/blink/app/(blink-layout)/[userId]/blinks",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "ts.external.directory.path": "/Users/aboelela/dev/front-end/react/blink/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/(blink-layout)/[userId]/blinks" />
+      <recent name="$PROJECT_DIR$/app/(blink-layout)/[userId]/blinks/[blinkId]" />
+      <recent name="$PROJECT_DIR$/app/(blink-layout)/[username]/[blinkId]" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/(blink-layout)/components/feeds" />
+      <recent name="$PROJECT_DIR$/app/api/posts/[postId]/react" />
+      <recent name="$PROJECT_DIR$/app/api/users/[id]/follow" />
+      <recent name="$PROJECT_DIR$/app/providers" />
+      <recent name="$PROJECT_DIR$/app/(auth)" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-WS-243.26053.12" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6dc19069-e6e2-427d-9d14-87cc8b6ef621" name="Changes" comment="" />
+      <created>1742064673807</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1742064673807</updated>
+      <workItem from="1742064675585" duration="794000" />
+      <workItem from="1742065475779" duration="6922000" />
+      <workItem from="1742073112591" duration="16550000" />
+      <workItem from="1742153168629" duration="10579000" />
+      <workItem from="1742173825707" duration="22000" />
+      <workItem from="1742173889161" duration="83000" />
+      <workItem from="1742173988406" duration="8695000" />
+      <workItem from="1742317331613" duration="10171000" />
+      <workItem from="1742329895320" duration="7320000" />
+      <workItem from="1742337328868" duration="6520000" />
+      <workItem from="1742404315645" duration="312000" />
+      <workItem from="1742404715441" duration="4041000" />
+      <workItem from="1742476197102" duration="107000" />
+      <workItem from="1742476314048" duration="7000" />
+      <workItem from="1742668341571" duration="3526000" />
+      <workItem from="1742672656615" duration="2728000" />
+      <workItem from="1742675415605" duration="377000" />
+      <workItem from="1742675821226" duration="91000" />
+      <workItem from="1742676252349" duration="3202000" />
+      <workItem from="1743575245568" duration="591000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
