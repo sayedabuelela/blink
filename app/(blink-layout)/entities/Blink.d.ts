@@ -8,4 +8,5 @@ export default interface Blink {
     likes: number;
     comments: number;
     user_reaction: string | null;
+    images?: string[];
 }

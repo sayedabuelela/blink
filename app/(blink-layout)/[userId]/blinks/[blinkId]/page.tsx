@@ -26,7 +26,7 @@ const fetchBlinkDetails = async (userId: string, blinkId: string): Promise<Blink
 };
 
 const BlinkDetails = async ({ params }: { params: { userId: string; blinkId: string } }) => {
-    const { userId, blinkId } = params;
+    const { userId, blinkId } = await params;
     const blink = await fetchBlinkDetails(userId, blinkId);
 
     return (
@@ -43,7 +43,7 @@ const BlinkDetails = async ({ params }: { params: { userId: string; blinkId: str
                 <div className="flex-1">
                     <div className="flex items-center space-x-1">
                         <Link href={`/${blink.user.id}`}
-                              className="font-medium text-gray-100 dark:text-gray-200 hover:underline">
+                            className="font-medium text-gray-100 dark:text-gray-200 hover:underline">
                             {blink.user.full_name}
                         </Link>
 
@@ -56,17 +56,17 @@ const BlinkDetails = async ({ params }: { params: { userId: string; blinkId: str
 
                     <p className="mt-2 text-gray-100 dark:text-gray-200">{blink.content}</p>
 
-                    <BlinkStats 
-                        userId={blink.user.id} 
-                        blinkId={blink.id} 
-                        initialComments={blink.comments} 
-                        initialLikes={blink.likes} 
+                    <BlinkStats
+                        userId={blink.user.id}
+                        blinkId={blink.id}
+                        initialComments={blink.comments}
+                        initialLikes={blink.likes}
                         user_reaction={blink.user_reaction}
                     />
                 </div>
             </div>
 
-            <CommentsSection userId={blink.user.id} blinkId={blink.id}/>
+            <CommentsSection userId={blink.user.id} blinkId={blink.id} />
         </div>
     );
 };

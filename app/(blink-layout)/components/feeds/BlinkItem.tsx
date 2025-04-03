@@ -17,7 +17,7 @@ const BlinkCard = ({ blink }: { blink: Blink }) => {
     const stopPropagation = (e: React.MouseEvent) => {
         e.stopPropagation();
     };
-
+    
     return (
         <div
             key={blink.id}
