@@ -3,9 +3,61 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { MessageCircle, BookmarkIcon } from 'lucide-react';
 import { formatDate } from "@/app/utilities/helpers";
-import Blink from "@/app/(blink-layout)/entities/Blink";
+import Blink, { BlinkImage } from "@/app/(blink-layout)/entities/Blink";
 import React from "react";
 import BlinkStats from "@/app/(blink-layout)/components/feeds/BlinkStats";
+import Image from "next/image";
+
+const ImageGrid = ({ images }: { images: BlinkImage[] | undefined }) => {
+    if (!images || images.length === 0) return null;
+
+    const getGridClass = (count: number) => {
+        switch (count) {
+            case 1:
+                return "grid-cols-1";
+            case 2:
+                return "grid-cols-2";
+            case 3:
+                return "grid-cols-2";
+            case 4:
+                return "grid-cols-2";
+            default:
+                return "grid-cols-2";
+        }
+    };
+
+    const getImageClass = (index: number, total: number) => {
+        if (total === 1) return "aspect-video";
+        if (total === 2) return "aspect-video";
+        if (total === 3) {
+            if (index === 0) return "row-span-2 aspect-square";
+            return "aspect-video";
+        }
+        if (total === 4) return "aspect-square";
+        return "aspect-video";
+    };
+
+    return (
+        <div className={`grid ${getGridClass(images.length)} gap-2 mt-3 rounded-xl overflow-hidden`}>
+            {images.map((image, index) => (
+                console.log(`http://localhost:3000/images/600x600/${image}`),
+                <div
+                    key={index}
+                    className={`relative ${getImageClass(index, images.length)}`}
+                >
+                    
+                    <Image
+                        src={`http://localhost:3000/images/600x600/${image}`}
+                        alt={`Blink image ${index + 1}`}
+                        fill
+                        className="object-cover"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    />
+                </div>
+            ))}
+        </div>
+    );
+};
 
 const BlinkCard = ({ blink }: { blink: Blink }) => {
     const router = useRouter();
@@ -63,6 +115,7 @@ const BlinkCard = ({ blink }: { blink: Blink }) => {
                     <p className="mt-2 text-gray-100 dark:text-gray-200">
                         {blink.content}
                     </p>
+                    <ImageGrid images={blink.images} />
                     <BlinkStats
                         userId={blink.user.id}
                         blinkId={blink.id}

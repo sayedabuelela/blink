@@ -5,12 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6dc19069-e6e2-427d-9d14-87cc8b6ef621" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +25,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "RunOnceActivity.OpenDatabaseViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
@@ -51,11 +47,11 @@
       <recent name="$PROJECT_DIR$/app/(blink-layout)/[username]/[blinkId]" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/(blink-layout)/[userId]" />
       <recent name="$PROJECT_DIR$/app/(blink-layout)/components/feeds" />
       <recent name="$PROJECT_DIR$/app/api/posts/[postId]/react" />
       <recent name="$PROJECT_DIR$/app/api/users/[id]/follow" />
       <recent name="$PROJECT_DIR$/app/providers" />
-      <recent name="$PROJECT_DIR$/app/(auth)" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -92,7 +88,7 @@
       <workItem from="1742675415605" duration="377000" />
       <workItem from="1742675821226" duration="91000" />
       <workItem from="1742676252349" duration="3202000" />
-      <workItem from="1743575245568" duration="591000" />
+      <workItem from="1743575245568" duration="1458000" />
     </task>
     <servers />
   </component>
